@@ -1,25 +1,17 @@
 @import "tailwindcss";
 
-/* Remove all link underlines and blue colors globally */
+/* Remove underlines only — do NOT force color */
 a {
-  text-decoration: none !important;
-  color: inherit !important;
+  text-decoration: none;
 }
 
 a:hover {
-  text-decoration: none !important;
-  color: inherit !important;
+  text-decoration: none;
 }
 
-/* Ensure no focus styles add underlines */
 a:focus {
-  text-decoration: none !important;
-  outline: none !important;
-}
-
-/* Remove visited link colors */
-a:visited {
-  color: inherit !important;
+  text-decoration: none;
+  outline: none;
 }
 
 /* Custom font classes */
