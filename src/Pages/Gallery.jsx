@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { FaQuoteLeft, FaStar, FaUserTie, FaBuilding, FaMapMarkerAlt } from 'react-icons/fa';
+import { FaQuoteLeft, FaStar, FaUserTie, FaBuilding } from 'react-icons/fa';
 
 const Gallery = () => {
   const [activeFilter, setActiveFilter] = useState('all');
@@ -95,6 +95,36 @@ const Gallery = () => {
       features: ['Course Management', 'Student Progress', 'Assessment Tools', 'Video Streaming'],
       client: 'Education Institute',
       duration: '6 months'
+    },
+    {
+      id: 10,
+      title: 'Brand Identity & Rebranding',
+      category: 'branding',
+      description: 'Complete brand identity overhaul including logo, color system, typography, and brand guidelines for a growing startup.',
+      technologies: ['Adobe Illustrator', 'Photoshop', 'Figma'],
+      features: ['Logo Design', 'Brand Guidelines', 'Color System', 'Brand Messaging'],
+      client: 'Tech Startup',
+      duration: '6 weeks'
+    },
+    {
+      id: 11,
+      title: 'Multi-Channel Digital Marketing Campaign',
+      category: 'marketing',
+      description: 'Integrated SEO, PPC, social media, and email marketing campaign that tripled qualified leads within 4 months.',
+      technologies: ['Google Ads', 'Meta Ads', 'SEMrush', 'Mailchimp'],
+      features: ['SEO Optimization', 'PPC Campaigns', 'Social Media Ads', 'Email Automation'],
+      client: 'E-commerce Retailer',
+      duration: '4 months'
+    },
+    {
+      id: 12,
+      title: 'Corporate Print & Packaging Design',
+      category: 'print',
+      description: 'End-to-end print design and production for corporate stationery, brochures, and product packaging.',
+      technologies: ['Adobe InDesign', 'Illustrator', 'CorelDRAW'],
+      features: ['Business Cards', 'Brochures & Flyers', 'Packaging Design', 'Print-Ready Files'],
+      client: 'Manufacturing Company',
+      duration: '8 weeks'
     }
   ];
 
@@ -102,14 +132,17 @@ const Gallery = () => {
     { key: 'all', label: 'All Projects' },
     { key: 'web', label: 'Web Development' },
     { key: 'mobile', label: 'Mobile Apps' },
-    { key: 'software', label: 'Software Solutions' }
+    { key: 'software', label: 'Software Solutions' },
+    { key: 'branding', label: 'Branding' },
+    { key: 'marketing', label: 'Digital Marketing' },
+    { key: 'print', label: 'Printing & Design' }
   ];
 
   const stats = [
-    { number: '500+', label: 'Projects Completed' },
-    { number: '200+', label: 'Happy Clients' },
+    { number: '300+', label: 'Projects Completed' },
+    { number: '300+', label: 'Happy Clients' },
     { number: '50+', label: 'Industry Awards' },
-    { number: '9+', label: 'Years Experience' }
+    { number: '11+', label: 'Years Experience' }
   ];
 
   const testimonials = [
@@ -167,6 +200,25 @@ const Gallery = () => {
     ? projects 
     : projects.filter(project => project.category === activeFilter);
 
+  // Category badge color mapping
+  const categoryColors = {
+    web: 'bg-blue-500',
+    mobile: 'bg-green-500',
+    software: 'bg-purple-500',
+    branding: 'bg-rose-500',
+    marketing: 'bg-sky-500',
+    print: 'bg-teal-500'
+  };
+
+  const categoryLabels = {
+    web: 'Web',
+    mobile: 'Mobile',
+    software: 'Software',
+    branding: 'Branding',
+    marketing: 'Marketing',
+    print: 'Print'
+  };
+
   const StarRating = ({ rating }) => {
     return (
       <div className="flex gap-1">
@@ -203,7 +255,8 @@ const Gallery = () => {
             </p>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto font-inter leading-relaxed">
               Explore our diverse portfolio of successful projects across web development, 
-              mobile applications, and custom software solutions for various industries.
+              mobile applications, custom software solutions, branding, digital marketing, 
+              and printing & design services for various industries.
             </p>
           </motion.div>
         </div>
@@ -282,11 +335,8 @@ const Gallery = () => {
                     <h3 className="text-xl font-bold text-gray-800 font-poppins group-hover:text-orange-600 transition-colors duration-300">
                       {project.title}
                     </h3>
-                    <span className={`px-3 py-1 rounded-full text-xs font-semibold text-white ${
-                      project.category === 'web' ? 'bg-blue-500' :
-                      project.category === 'mobile' ? 'bg-green-500' : 'bg-purple-500'
-                    }`}>
-                      {project.category === 'web' ? 'Web' : project.category === 'mobile' ? 'Mobile' : 'Software'}
+                    <span className={`px-3 py-1 rounded-full text-xs font-semibold text-white ${categoryColors[project.category]}`}>
+                      {categoryLabels[project.category]}
                     </span>
                   </div>
                   

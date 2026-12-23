@@ -18,7 +18,6 @@ const Home = () => {
         'Cross-browser compatibility',
         'Content management system integration'
       ],
-    //   technologies: 'HTML5, CSS3, JavaScript, React, WordPress, Shopify'
     },
     {
       title: 'Software Development',
@@ -33,7 +32,6 @@ const Home = () => {
         'Maintenance and support services',
         'Performance monitoring and analytics'
       ],
-    //   technologies: 'Node.js, Python, Java, .NET, PostgreSQL, MongoDB'
     },
     {
       title: 'Mobile App Development',
@@ -48,7 +46,6 @@ const Home = () => {
         'Offline functionality',
         'Security and data protection'
       ],
-    //   technologies: 'React Native, Flutter, Swift, Kotlin, Firebase'
     },
     {
       title: 'Web Security',
@@ -63,7 +60,6 @@ const Home = () => {
         'Data encryption and protection',
         'GDPR and compliance consulting'
       ],
-    //   technologies: 'SSL/TLS, OWASP, Penetration Testing, Security Headers'
     },
     {
       title: 'Content Marketing',
@@ -78,7 +74,6 @@ const Home = () => {
         'Content performance analytics',
         'Brand storytelling and messaging'
       ],
-    //   technologies: 'Google Analytics, SEMrush, HubSpot, Mailchimp'
     },
     {
       title: 'Content Creation',
@@ -93,15 +88,56 @@ const Home = () => {
         'Social media graphics',
         'Brand guideline development'
       ],
-    //   technologies: 'Adobe Creative Suite, Figma, Canva, Final Cut Pro'
+    },
+    {
+      title: 'Branding Service',
+      description: 'Strategic branding that defines your identity, builds recognition, and creates lasting connections with your audience across every touchpoint.',
+      gradient: 'from-rose-500 to-pink-500',
+      bg: 'from-rose-50 to-pink-50',
+      features: [
+        'Brand strategy and positioning',
+        'Logo design and visual identity',
+        'Brand messaging and tone of voice',
+        'Brand guidelines and style guides',
+        'Rebranding and brand refresh',
+        'Brand asset management'
+      ],
+    },
+    {
+      title: 'Digital Marketing',
+      description: 'Data-driven digital marketing strategies that boost visibility, generate leads, and maximize ROI across all digital channels.',
+      gradient: 'from-sky-500 to-blue-500',
+      bg: 'from-sky-50 to-blue-50',
+      features: [
+        'Search engine optimization (SEO)',
+        'Pay-per-click (PPC) advertising',
+        'Social media marketing',
+        'Email marketing automation',
+        'Conversion rate optimization',
+        'Analytics and performance reporting'
+      ],
+    },
+    {
+      title: 'Printing and Design Service',
+      description: 'High-quality printing and design solutions for all your business and marketing materials, from business cards to large-format prints.',
+      gradient: 'from-teal-500 to-emerald-500',
+      bg: 'from-teal-50 to-emerald-50',
+      features: [
+        'Business cards and stationery',
+        'Brochures, flyers, and posters',
+        'Banners and large-format printing',
+        'Packaging design and printing',
+        'Promotional merchandise printing',
+        'Print-ready design and file preparation'
+      ],
     }
   ];
 
-   const whyChooseUs = [
+    const whyChooseUs = [
     {
       icon: FaUsers,
       title: 'Expert Team',
-      description: 'Our team consists of experienced developers, designers, and digital strategists with proven track records in delivering successful projects.',
+      description: 'Our team consists of experienced developers, designers, brand strategists, and marketing specialists with proven track records in delivering successful projects.',
       color: 'from-blue-500 to-cyan-500'
     },
     {
@@ -124,8 +160,8 @@ const Home = () => {
     },
     {
       icon: FaLightbulb,
-      title: 'Innovative Solutions',
-      description: 'We stay updated with the latest technologies and trends to provide cutting-edge solutions for your business.',
+      title: 'End-to-End Solutions',
+      description: 'From website design and mobile apps to branding, digital marketing, and printing — we are your single partner for every digital and print need.',
       color: 'from-yellow-500 to-amber-500'
     },
     {
@@ -137,9 +173,9 @@ const Home = () => {
   ];
 
   const stats = [
-    { number: '150+', label: 'Projects Completed' },
-    { number: '50+', label: 'Happy Clients' },
-    { number: '9+', label: 'Years Experience' },
+    { number: '300+', label: 'Projects Completed' },
+    { number: '300+', label: 'Happy Clients' },
+    { number: '11+', label: 'Years Experience' },
     { number: '24/7', label: 'Support' }
   ];
 
@@ -195,8 +231,9 @@ const Home = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
           >
-            Comprehensive digital solutions including web design, software development, 
-            mobile apps, security, and content marketing services.
+            With over 11 years of experience, we deliver comprehensive digital solutions including web design,
+            software development, mobile apps, web security, content marketing, branding, digital marketing,
+            and printing & design services.
           </motion.p>
           <motion.div
             className="flex flex-col sm:flex-row gap-4 justify-center font-poppins"
@@ -282,12 +319,6 @@ const Home = () => {
                     ))}
                   </ul>
                 </div>
-
-                {/* Technologies */}
-                {/* <div className="pt-4 border-t border-gray-200">
-                  <h4 className="text-sm font-semibold text-gray-500 mb-2 font-poppins uppercase tracking-wide">Technologies</h4>
-                  <p className="text-sm text-gray-600 font-inter">{service.technologies}</p>
-                </div> */}
               </motion.div>
             ))}
           </div>
@@ -334,7 +365,7 @@ const Home = () => {
       </section>
 
       {/* Why Choose Us Section */}
-            <section className="py-20 bg-gradient-to-r from-orange-50 to-amber-50">
+      <section className="py-20 bg-gradient-to-r from-orange-50 to-amber-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             className="text-center mb-16"
@@ -399,7 +430,6 @@ const Home = () => {
         </div>
       </section>
 
-      
     </div>
   );
 };

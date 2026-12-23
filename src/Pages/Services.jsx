@@ -152,12 +152,87 @@ const Services = () => {
       ],
       gradient: 'from-indigo-500 to-purple-500',
       bg: 'from-indigo-50 to-purple-50'
+    },
+    {
+      title: 'Branding Service',
+      description: 'Strategic branding that defines your identity, builds recognition, and creates lasting connections with your audience. We craft cohesive brand experiences across every touchpoint — from logo and messaging to full brand guidelines.',
+      features: [
+        'Brand strategy and positioning',
+        'Logo design and visual identity systems',
+        'Brand messaging, tone of voice, and taglines',
+        'Brand guidelines and style guides',
+        'Rebranding and brand refresh services',
+        'Brand asset management and templates',
+        'Competitive brand analysis',
+        'Brand launch and rollout support'
+      ],
+      technologies: 'Adobe Illustrator, Photoshop, Figma, Canva, Brandfolder, Frontify',
+      process: [
+        'Brand Discovery & Research',
+        'Positioning & Strategy',
+        'Logo & Identity Design',
+        'Messaging & Guidelines',
+        'Brand Asset Creation',
+        'Launch & Implementation'
+      ],
+      gradient: 'from-rose-500 to-pink-500',
+      bg: 'from-rose-50 to-pink-50'
+    },
+    {
+      title: 'Digital Marketing',
+      description: 'Data-driven digital marketing strategies that boost visibility, generate qualified leads, and maximize ROI across all digital channels. We combine creativity with analytics to deliver measurable growth.',
+      features: [
+        'Search engine optimization (SEO) — on-page, off-page & technical',
+        'Pay-per-click (PPC) advertising — Google Ads & social ads',
+        'Social media marketing and community management',
+        'Email marketing automation and drip campaigns',
+        'Conversion rate optimization (CRO)',
+        'Marketing analytics and performance reporting',
+        'Lead generation and sales funnel optimization',
+        'Remarketing and retargeting campaigns'
+      ],
+      technologies: 'Google Ads, Google Analytics, Meta Ads Manager, SEMrush, Ahrefs, Mailchimp, HubSpot',
+      process: [
+        'Market & Competitor Research',
+        'Channel Strategy & Planning',
+        'Campaign Setup & Creative',
+        'Launch & Optimization',
+        'Performance Tracking',
+        'Reporting & Strategy Refinement'
+      ],
+      gradient: 'from-sky-500 to-blue-500',
+      bg: 'from-sky-50 to-blue-50'
+    },
+    {
+      title: 'Printing and Design Service',
+      description: 'High-quality printing and design solutions for all your business and marketing materials — from business cards and brochures to large-format banners and packaging. Print-ready design, precise color management, and on-time delivery.',
+      features: [
+        'Business cards, letterheads & stationery',
+        'Brochures, flyers, posters & catalogs',
+        'Banners, signage & large-format printing',
+        'Packaging design and printing',
+        'Promotional merchandise and branded items',
+        'Print-ready design and file preparation (CMYK, bleed, trim)',
+        'Color matching and proofing',
+        'Bulk printing and fulfillment'
+      ],
+      technologies: 'Adobe InDesign, Illustrator, Photoshop, CorelDRAW, RIP Software, CMYK Color Management',
+      process: [
+        'Brief & Print Specification',
+        'Design & Layout Creation',
+        'Proofing & Client Approval',
+        'Print-Ready File Preparation',
+        'Production & Quality Check',
+        'Delivery & Fulfillment'
+      ],
+      gradient: 'from-teal-500 to-emerald-500',
+      bg: 'from-teal-50 to-emerald-50'
     }
   ];
 
   const serviceStats = [
-    { number: '500+', label: 'Projects Completed' },
-    { number: '200+', label: 'Satisfied Clients' },
+    { number: '300+', label: 'Projects Completed' },
+    { number: '300+', label: 'Satisfied Clients' },
     { number: '99%', label: 'Client Retention' },
     { number: '24/7', label: 'Support Available' }
   ];
@@ -193,7 +268,7 @@ const Services = () => {
               Comprehensive Digital Solutions for Modern Businesses
             </p>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto font-inter leading-relaxed">
-              With 9 years of expertise, we deliver end-to-end digital solutions that drive growth, 
+              With 11 years of expertise, we deliver end-to-end digital solutions that drive growth, 
               enhance efficiency, and create exceptional digital experiences for your customers.
             </p>
           </motion.div>
@@ -373,17 +448,17 @@ const Services = () => {
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
                   <div className="w-12 h-12 bg-orange-500 rounded-full flex items-center justify-center text-white font-bold text-lg flex-shrink-0 font-poppins">
-                    9+
+                    11+
                   </div>
                   <div>
                     <h3 className="text-xl font-semibold text-gray-800 mb-2 font-poppins">Years of Experience</h3>
-                    <p className="text-gray-600 font-inter">Nearly a decade of delivering successful digital projects across various industries and business domains.</p>
+                    <p className="text-gray-600 font-inter">Over a decade of delivering successful digital projects across various industries and business domains.</p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-4">
                   <div className="w-12 h-12 bg-orange-500 rounded-full flex items-center justify-center text-white font-bold text-lg flex-shrink-0 font-poppins">
-                    500+
+                    300+
                   </div>
                   <div>
                     <h3 className="text-xl font-semibold text-gray-800 mb-2 font-poppins">Successful Projects</h3>
@@ -457,7 +532,7 @@ const Services = () => {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >
-            Contact 
+            Contact Us
           </motion.a>
         </div>
       </section>

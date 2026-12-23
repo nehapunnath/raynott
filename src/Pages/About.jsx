@@ -14,7 +14,9 @@ import {
   FaCalendarAlt,
   FaProjectDiagram,
   FaUserCheck,
-  FaMapMarkerAlt
+  FaMapMarkerAlt,
+  FaPrint,
+  FaBullhorn
 } from 'react-icons/fa';
 
 const About = () => {
@@ -57,7 +59,7 @@ const About = () => {
     { 
       year: '2019', 
       event: 'Service Expansion', 
-      description: 'Expanded our service portfolio to include comprehensive digital marketing and mobile app development',
+      description: 'Expanded our service portfolio to include comprehensive digital marketing, branding, and mobile app development',
       icon: FaGlobeAmericas
     },
     { 
@@ -73,9 +75,9 @@ const About = () => {
       icon: FaMapMarkerAlt
     },
     { 
-      year: '2024', 
-      event: 'Excellence Milestone', 
-      description: 'Celebrated 9 years of delivering cutting-edge digital solutions with 500+ successful projects',
+      year: '2026', 
+      event: '11 Years of Excellence', 
+      description: 'Celebrated 11 years of delivering cutting-edge digital solutions with 300+ successful projects and 300+ happy clients',
       icon: FaCalendarAlt
     }
   ];
@@ -93,20 +95,30 @@ const About = () => {
     },
     {
       category: 'Digital Marketing',
-      items: ['SEO Optimization', 'Content Strategy', 'Social Media Marketing', 'PPC Campaigns', 'Analytics'],
+      items: ['SEO Optimization', 'Content Strategy', 'Social Media Marketing', 'PPC Campaigns', 'Analytics', 'Email Automation'],
       icon: FaChartLine
     },
     {
       category: 'Design & UX',
       items: ['UI/UX Design', 'Brand Identity', 'Prototyping', 'User Research', 'Design Systems'],
       icon: FaPalette
+    },
+    {
+      category: 'Branding & Identity',
+      items: ['Brand Strategy', 'Logo Design', 'Brand Guidelines', 'Rebranding', 'Brand Messaging'],
+      icon: FaBullhorn
+    },
+    {
+      category: 'Printing & Design',
+      items: ['Business Cards', 'Brochures & Flyers', 'Banners & Signage', 'Packaging Design', 'Promotional Merchandise'],
+      icon: FaPrint
     }
   ];
 
   const stats = [
-    { number: '9+', label: 'Years Experience', icon: FaCalendarAlt, color: 'from-orange-500 to-amber-500' },
-    { number: '500+', label: 'Projects Delivered', icon: FaProjectDiagram, color: 'from-blue-500 to-cyan-500' },
-    { number: '200+', label: 'Happy Clients', icon: FaUserCheck, color: 'from-green-500 to-emerald-500' },
+    { number: '11+', label: 'Years Experience', icon: FaCalendarAlt, color: 'from-orange-500 to-amber-500' },
+    { number: '300+', label: 'Projects Delivered', icon: FaProjectDiagram, color: 'from-blue-500 to-cyan-500' },
+    { number: '300+', label: 'Happy Clients', icon: FaUserCheck, color: 'from-green-500 to-emerald-500' },
     { number: '15+', label: 'Countries Served', icon: FaGlobeAmericas, color: 'from-purple-500 to-pink-500' }
   ];
 
@@ -130,10 +142,11 @@ const About = () => {
               Pioneering Digital Excellence Since 2015
             </p>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto font-inter leading-relaxed">
-              For nearly a decade, Raynott Technologies has been at the forefront of digital innovation, 
+              For over 11 years, Raynott Technologies has been at the forefront of digital innovation, 
               helping businesses transform their digital presence through cutting-edge web solutions, 
-              software development, and strategic digital marketing. Our journey began with a simple 
-              mission: to bridge the gap between business objectives and technological possibilities.
+              software development, mobile apps, web security, content marketing, branding, digital 
+              marketing, and printing & design services. Our journey began with a simple mission: to 
+              bridge the gap between business objectives and technological possibilities.
             </p>
           </motion.div>
         </div>
@@ -163,15 +176,15 @@ const About = () => {
                   strategic partners who could navigate the complex digital landscape.
                 </p>
                 <p>
-                  Over the past 9 years, we've evolved from a specialized web development agency into 
+                  Over the past 11 years, we've evolved from a specialized web development agency into 
                   a comprehensive digital solutions provider. Our growth has been driven by our commitment 
                   to understanding our clients' unique challenges and delivering solutions that drive 
                   measurable results.
                 </p>
                 <p>
-                  Today, we serve clients across various industries, from startups to established enterprises, 
-                  helping them leverage technology to achieve their business objectives and stay competitive 
-                  in an ever-changing digital world.
+                  Today, we serve 300+ happy clients across various industries, from startups to established 
+                  enterprises, helping them leverage technology to achieve their business objectives and stay 
+                  competitive in an ever-changing digital world.
                 </p>
               </div>
             </motion.div>
@@ -215,7 +228,7 @@ const About = () => {
               Our <span className="bg-clip-text text-transparent bg-gradient-to-r from-orange-600 to-amber-600">Core Values</span>
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto font-inter">
-              The fundamental principles that have guided our success for nearly a decade
+              The fundamental principles that have guided our success for over a decade
             </p>
           </motion.div>
 
@@ -257,11 +270,11 @@ const About = () => {
               Our <span className="bg-clip-text text-transparent bg-gradient-to-r from-orange-600 to-amber-600">Areas of Expertise</span>
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto font-inter">
-              Comprehensive digital capabilities built over 9 years of industry experience
+              Comprehensive digital capabilities built over 11 years of industry experience
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {expertise.map((area, index) => (
               <motion.div
                 key={area.category}
@@ -307,7 +320,7 @@ const About = () => {
               Our <span className="bg-clip-text text-transparent bg-gradient-to-r from-orange-600 to-amber-600">Growth Journey</span>
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto font-inter">
-              Key milestones in our 9-year journey of digital innovation and excellence
+              Key milestones in our 11-year journey of digital innovation and excellence
             </p>
           </motion.div>
 
